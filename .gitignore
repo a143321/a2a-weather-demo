@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.ruff_cache/
+
+# 仮想環境
+.venv/
+venv/
+
+# 環境変数（秘密情報を含む）
+.env
+!.env.example
+
+# デプロイメタデータ（Engine ID はローカル固有）
+deployment_metadata.json
+
+# ADK セッション DB
+app/.adk/
+.adk/
+
+# 依存ファイル（uv export で生成）
+app/app_utils/.requirements.txt
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Jupyter
+*.ipynb_checkpoints/
